@@ -43,7 +43,7 @@ public class Calculos {
     public double[] absolutos(double[] numeros) {
         double[] resultado = new double[numeros.length];
         for (int i = 0; i < numeros.length; i++) {
-            resultado[i] = numeros[i];
+            resultado[i] = Math.abs(numeros[i]);
         }
         return resultado;
     }
